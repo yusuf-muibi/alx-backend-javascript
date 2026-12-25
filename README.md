@@ -22,8 +22,13 @@ Each folder holds one project. Run a solution with `npm test` from inside its fo
 
 ## Notes
 
-This repository is my coursework. The task descriptions belong to ALX, so only my solutions are kept here.
+The task descriptions belong to ALX and are not kept here.
 
-## Author
+## Credits
+
+* Folders `0x02`, `0x03`, `0x04` and `0x06`, and most of `0x05`, contain code by Bezaleel Olakunori, from [B3zaleel/alx-backend-javascript](https://github.com/B3zaleel/alx-backend-javascript).
+* Some short files in `0x00` and `0x01` match that repository too. The rest of those two folders is my coursework.
+
+## Repository kept by
 
 Yusuf Muibi, [github.com/yusuf-muibi](https://github.com/yusuf-muibi)
